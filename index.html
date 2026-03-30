@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoonLanding</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">MoonLanding</div>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Launch Your Ideas Into Orbit</h1>
+      <p>A modern platform built for speed, simplicity, and scale. Get started in seconds.</p>
+      <div class="hero-buttons">
+        <a href="#features" class="btn btn-primary">Get Started</a>
+        <a href="#about" class="btn btn-secondary">Learn More</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="features" class="features">
+    <h2 class="section-title">Features</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon">&#9889;</div>
+        <h3>Lightning Fast</h3>
+        <p>Optimized for performance with sub-second load times across all devices.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">&#128274;</div>
+        <h3>Secure by Default</h3>
+        <p>Built-in security best practices to keep your data safe and protected.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">&#127912;</div>
+        <h3>Beautiful Design</h3>
+        <p>Clean, modern aesthetics that look great on every screen size.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">&#128640;</div>
+        <h3>Easy Deploy</h3>
+        <p>Deploy anywhere with Docker support. Ship to production in minutes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2 class="section-title">About</h2>
+    <p class="about-text">
+      MoonLanding is a lightweight landing page template designed to get your project online quickly.
+      Built with plain HTML and CSS, it requires no build tools and deploys effortlessly
+      using Docker containers on platforms like Coolify.
+    </p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks for reaching out!');">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 MoonLanding. All rights reserved.</p>
+  </footer>
+</body>
+</html>

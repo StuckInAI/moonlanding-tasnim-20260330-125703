@@ -1,0 +1,11 @@
+{
+  "name": "moonlanding",
+  "version": "1.0.0",
+  "description": "A simple landing page",
+  "scripts": {
+    "start": "npx serve -s . -l 3000"
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}
